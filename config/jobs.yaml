@@ -1,0 +1,38 @@
+# LinkedIn Job Scraper Configuration
+
+# Platform type: LINKEDIN_REGULAR, LINKEDIN_RECRUITER_CORPORATE, or LINKEDIN_RECRUITER_LITE
+platform_type: LINKEDIN_REGULAR
+
+# Job search queries
+job_searches:
+  - role: "Software Engineer"
+    location: "San Francisco, CA"
+    # Optional: time filter (24hr, week, month)
+    time_filter: "week"
+    # Optional: experience level (internship, entry_level, associate, mid_senior, director, executive)
+    experience_level: "mid_senior"
+    # Optional: remote filter (on_site, remote, hybrid)
+    remote_filter: "remote"
+    
+  - role: "Python Developer"
+    location: "New York, NY"
+    time_filter: "24hr"
+    experience_level: "entry_level"
+
+# Maximum number of jobs to scrape per search query
+max_jobs_per_search: 10
+
+# Output configuration
+output:
+  # Path to save the scraped jobs JSON file
+  file_path: "data/jobs.json"
+  # Whether to append to existing file or overwrite
+  append: false
+
+# Browser configuration
+browser:
+  # Override headless mode (true/false, or null to auto-detect)
+  headless: false
+  # Timeout in seconds for page operations
+  timeout: 60
+
